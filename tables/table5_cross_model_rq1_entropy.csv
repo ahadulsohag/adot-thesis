@@ -1,0 +1,5 @@
+Model,Benchmark,Mean max_H (Correct),Mean max_H (Incorrect),ROC-AUC,Mann-Whitney p
+Qwen2.5-7B,GSM8K,0.6478,0.864,0.6798,5.356e-18
+Llama-3.1-8B,GSM8K,1.0737,1.406,0.7044,2.626e-28
+Qwen2.5-7B,MATH-500,0.8562,1.2316,0.7329,1.655e-19
+Llama-3.1-8B,MATH-500,1.631,2.0515,0.7284,6.055e-18

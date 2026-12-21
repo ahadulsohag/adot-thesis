@@ -1,0 +1,21 @@
+\begin{tabular}{llrrrlrrrrr}
+\toprule
+Benchmark & Method & N & Correct & Acc (%) & 95% CI & Avg Tokens & Med Tokens & Savings (%) & Step Expand (%) & Prob Expand (%) \\
+\midrule
+GSM8K & Standard CoT & 1319 & 1215 & 92.12 & [90.5, 93.5] & 233.96 & 222.00 & 0.00 & NaN & NaN \\
+GSM8K & TALE Global & 1319 & 1119 & 84.84 & [82.8, 86.7] & 105.19 & 90.00 & 55.04 & NaN & NaN \\
+GSM8K & ADOT Final & 1319 & 1096 & 83.09 & [81.0, 85.0] & 84.65 & 78.00 & 63.82 & 19.61 & 49.36 \\
+GSM8K & ADOT NoSwitch & 1319 & 1090 & 82.64 & [80.5, 84.6] & 72.21 & 64.00 & 69.13 & 0.00 & 0.00 \\
+GSM8K & Static CoD & 1319 & 900 & 68.23 & [65.7, 70.7] & 47.52 & 44.00 & 79.69 & NaN & NaN \\
+MATH-500 & Standard CoT & 500 & 370 & 74.00 & [70.0, 77.7] & 548.34 & 487.00 & 0.00 & NaN & NaN \\
+MATH-500 & TALE Global & 500 & 341 & 68.20 & [64.0, 72.1] & 362.01 & 299.50 & 33.98 & NaN & NaN \\
+MATH-500 & ADOT Final & 500 & 295 & 59.00 & [54.6, 63.2] & 240.30 & 163.50 & 56.18 & 27.76 & 78.40 \\
+MATH-500 & ADOT NoSwitch & 500 & 277 & 55.40 & [51.0, 59.7] & 199.36 & 151.00 & 63.64 & 0.00 & 0.00 \\
+MATH-500 & Static CoD & 500 & 202 & 40.40 & [36.2, 44.8] & 90.75 & 58.00 & 83.45 & NaN & NaN \\
+HumanEval & Standard CoT & 164 & 120 & 73.17 & [65.9, 79.4] & 452.51 & 454.50 & 0.00 & NaN & NaN \\
+HumanEval & TALE Global & 164 & 117 & 71.34 & [64.0, 77.7] & 64.87 & 57.00 & 85.67 & NaN & NaN \\
+HumanEval & ADOT Final & 164 & 125 & 76.22 & [69.2, 82.1] & 140.43 & 125.50 & 68.97 & 34.94 & 75.00 \\
+HumanEval & ADOT NoSwitch & 164 & 129 & 78.66 & [71.8, 84.2] & 127.59 & 112.50 & 71.80 & 0.00 & 0.00 \\
+HumanEval & Static CoD & 164 & 123 & 75.00 & [67.9, 81.0] & 107.41 & 99.00 & 76.26 & NaN & NaN \\
+\bottomrule
+\end{tabular}

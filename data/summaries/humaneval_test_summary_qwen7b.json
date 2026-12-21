@@ -1,0 +1,36 @@
+{
+  "ADOT Final": {
+    "n": 164,
+    "accuracy": 76.22,
+    "avg_tokens": 140.43,
+    "savings_pct": 68.97,
+    "step_expand_pct": 34.94,
+    "prob_expand_pct": 75.0
+  },
+  "ADOT NoSwitch": {
+    "n": 164,
+    "accuracy": 78.66,
+    "avg_tokens": 127.59,
+    "savings_pct": 71.8,
+    "step_expand_pct": 0.0,
+    "prob_expand_pct": 0.0
+  },
+  "Static CoD": {
+    "n": 164,
+    "accuracy": 75.0,
+    "avg_tokens": 107.41,
+    "savings_pct": 76.26
+  },
+  "TALE Global": {
+    "n": 164,
+    "accuracy": 71.34,
+    "avg_tokens": 64.87,
+    "savings_pct": 85.67
+  },
+  "Standard CoT": {
+    "n": 164,
+    "accuracy": 73.17,
+    "avg_tokens": 452.51,
+    "savings_pct": 0.0
+  }
+}
